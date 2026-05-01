@@ -48,5 +48,3 @@ pytest tests/test_agent.py
 ```
 
 ---
-
-That is it.
